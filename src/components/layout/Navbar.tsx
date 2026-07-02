@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { supabase } from "../../lib/supabase";
 import EditProfile from '../profile/EditProfile';
-import { Heart, ShoppingBag } from 'lucide-react'; // Importación nueva
+import { Heart, ShoppingBag } from 'lucide-react';
 
 const Navbar = () => {
   const [session, setSession] = useState<any>(null);
@@ -43,27 +43,28 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="flex justify-between items-center py-4 px-8 bg-white border-b border-slate-100 relative z-[100]">
-      <Link to="/" className="font-black text-2xl text-violet-600">EduPro</Link>
+    <nav className="flex justify-between items-center py-3 px-4 md:px-8 bg-white border-b border-slate-100 relative z-[100]">
+      <Link to="/" className="font-black text-xl md:text-2xl text-violet-600">EduPro</Link>
       
-      <div className="flex items-center gap-6">
-        <Link to="/courses" className="font-bold text-slate-500 hover:text-violet-600">Cursos</Link>
+      <div className="flex items-center gap-3 md:gap-6">
+        <Link to="/courses" className="font-bold text-sm md:text-base text-slate-500 hover:text-violet-600">Cursos</Link>
         
-        {/* Nuevos enlaces para Wishlist y Cart */}
         <Link to="/wishlist" className="text-slate-500 hover:text-red-500 transition-colors">
-          <Heart className="w-6 h-6" />
+          <Heart className="w-5 h-5 md:w-6 md:h-6" />
         </Link>
         <Link to="/cart" className="text-slate-500 hover:text-violet-600 transition-colors">
-          <ShoppingBag className="w-6 h-6" />
+          <ShoppingBag className="w-5 h-5 md:w-6 md:h-6" />
         </Link>
         
         {session ? (
           <div className="relative">
             <button 
               onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-              className="flex items-center gap-2 p-2 rounded-2xl hover:bg-slate-50 transition-all"
+              className="flex items-center gap-1 p-1 md:p-2 rounded-2xl hover:bg-slate-50 transition-all"
             >
-              <span className="font-bold text-slate-700">{profile?.full_name || "Perfil"}</span>
+              <span className="font-bold text-sm md:text-base text-slate-700 truncate max-w-[80px]">
+                {profile?.full_name?.split(' ')[0] || "Perfil"}
+              </span>
             </button>
 
             {isDropdownOpen && (
@@ -98,7 +99,7 @@ const Navbar = () => {
             )}
           </div>
         ) : (
-          <Link to="/auth" className="bg-violet-600 text-white px-6 py-2 rounded-xl font-bold">Login</Link>
+          <Link to="/auth" className="bg-violet-600 text-white px-4 py-2 md:px-6 rounded-xl font-bold text-sm md:text-base">Login</Link>
         )}
       </div>
     </nav>

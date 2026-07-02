@@ -1,0 +1,70 @@
+/* src/components/Auth/auth.css */
+.auth-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 60;
+}
+
+.auth-modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  width: 420px;
+  max-width: calc(100% - 32px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.auth-modal h2 {
+  margin: 0 0 8px 0;
+  font-size: 22px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e6e6e6;
+}
+
+.auth-msg {
+  color: #b00020;
+  font-size: 13px;
+  min-height: 18px;
+}
+
+.primary-btn {
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #7b4cff, #9b6bff);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.secondary-link {
+  color: #6b46ff;
+  cursor: pointer;
+  text-decoration: underline;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+}
+

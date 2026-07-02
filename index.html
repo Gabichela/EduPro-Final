@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>elearning-new</title>
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+    <!-- Si usas Tailwind importado desde /src/index.css puedes enlazarlo aquí
+         (opcional si ya lo importas en main.tsx) -->
+    <!-- <link rel="stylesheet" href="/src/index.css" /> -->
+
+    <style>
+      /* Material Icons helper */
+      .material-icons {
+        font-family: 'Material Icons';
+        font-weight: normal;
+        font-style: normal;
+        font-size: 20px;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        display: inline-block;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        -webkit-font-feature-settings: 'liga';
+        font-feature-settings: 'liga';
+        -webkit-font-smoothing: antialiased;
+        vertical-align: middle;
+      }
+      .material-icons.notranslate { /* evita traducciones automáticas por algunos navegadores/extensiones */
+        unicode-bidi: isolate; /* alternativa segura a 'speak' */
+      }
+
+      /* badge básico */
+      .nav-badge {
+        position: absolute;
+        top: -6px;
+        right: -6px;
+        min-width: 18px;
+        height: 18px;
+        padding: 0 5px;
+        border-radius: 999px;
+        background: #ef4444;
+        color: white;
+        font-size: 11px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.12);
+      }
+
+      /* small icon container */
+      .small-icon-btn {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+      }
+      .small-icon-btn:hover { background: rgba(15,23,42,0.04); }
+
+      /* dropdown card preview */
+      .mini-panel {
+        width: 320px;
+        max-width: calc(100vw - 32px);
+        background: white;
+        border: 1px solid rgba(15,23,42,0.06);
+        border-radius: 12px;
+        box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+        padding: 12px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
